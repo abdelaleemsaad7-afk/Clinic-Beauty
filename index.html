@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Clinic Beauty </title>
+<link rel="stylesheet" href="2.css">
+</head>
+<body>
+<header class="site-header">
+<div class="brand">
+<div class="logo">CB</div>
+<div class="brand-text">
+<div class="brand-title">Clinic Beauty</div>
+<div class="brand-sub">Premium Skincare & Makeup</div>
+</div>
+</div>
+
+<nav class="main-nav">
+<a href="#shop">Shop</a>
+<a href="#test">Skin Test</a>
+<a href="#journey">My Journey</a>
+<a href="#chat">Community</a>
+<button id="bookBtn" class="btn gold">Book Appointment</button>
+</nav>
+</header>
+
+  <!-- HERO -->
+<section class="hero" id="home">
+<div class="hero-left">
+<h1>Your Beauty, Our Mission</h1>
+<p class="lead">Luxury  clinic blending dermatology expertise with professional makeup tools — tailored routines at the best prices.</p>
+<div class="hero-ctas">
+<a class="btn gold" href="#shop">Shop Now</a>
+<a class="btn outline" href="#test">Take Skin Test</a>
+</div>
+
+<ul class="hero-features">
+<li><strong>Dermatology Consults</strong> • Personalized routines</li>
+<li><strong>Makeup Tools</strong> • Pro brushes & applicators</li>
+</ul>
+</div>
+
+<div class="hero-right">
+<div class="hero-card">
+<div class="hero-media"></div>
+<div class="hero-card-body">
+<h3>Book a Pro Consultation</h3>
+<p>Get a personalized plan from our in-house dermatologist.</p>
+<div class="card-actions">
+<button id="bookNow" class="btn gold">Book Now</button>
+<button id="freeConsult" class="btn outline">Free Consult</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+  <!-- About -->
+<section class="about">
+<div class="container">
+<h2>Why Beauty Matters</h2>
+<p>Beauty reflects health and self-care. We empower women with evidence-based dermatological care, luxurious skincare and professional makeup tools — not trends but routines that last.</p>
+</div>
+</section>
+
+  <!-- TEST -->
+<section id="test" class="container section">
+<div class="grid-2">
+<div class="card">
+<h3>Interactive Skin Test</h3>
+<form id="skinForm">
+<label>How does your skin feel after washing?</label>
+<select id="q1" required>
+<option value="">Choose...</option>
+<option value="dry">Dry</option>
+<option value="oily">Oily</option>
+<option value="normal">Normal</option>
+<option value="combination">Combination</option>
+</select>
+
+<label>Any concerns?</label>
+<select id="q2">
+<option value="">None</option>
+<option value="acne">Acne</option>
+<option value="sensitive">Sensitivity / Redness</option>
+<option value="pigment">Hyperpigmentation</option>
+</select>
+
+<div class="form-actions">
+<button type="submit" class="btn gold">Get Recommendations</button>
+<button type="button" id="resetTest" class="btn outline">Reset</button>
+</div>
+</form>
+
+<div id="resultBox" class="result-box">
+<h4>Result</h4>
+<p id="resultText">Answer the test to see tailored advice.</p>
+
+<div id="suggestions" class="hidden">
+<h5>Suggested Products</h5>
+<div id="productsGrid" class="products-grid"></div>
+</div>
+
+<div id="tips" class="hidden">
+<h5>Daily Home Tips</h5>
+<ul id="tipsList"></ul>
+</div>
+
+<div id="avoid" class="hidden">
+<h5>Things to Avoid</h5>
+<ul id="avoidList"></ul>
+</div>
+</div>
+</div>
+
+<aside class="card">
+<h3>My Skin Journey</h3>
+<p class="muted">Track progress — add notes & photos.</p>
+
+<div class="journey-actions">
+<input id="journeyNote" placeholder="Quick note for today" />
+<input id="journeyImage" type="file" accept="image/*" />
+<button id="addJourney" class="btn gold">Add Entry</button>
+</div>
+
+<div id="journeyList" class="journey-list"></div>
+
+<hr />
+
+<h4>AI Skin Analysis (Placeholder)</h4>
+<p class="muted">Upload a photo — integrate a vision API later.</p>
+<input id="aiImage" type="file" accept="image/*" />
+<button id="aiAnalyze" class="btn outline">Analyze (placeholder)</button>
+
+<hr />
+
+<h4>Makeup Tools</h4>
+<p class="muted">Pro brushes & sponges shown below.</p>
+<div class="tools">
+<img src="/2/Sp.jpg" alt="">
+<img src="/2/br.jpg" alt="">
+</div>
+</aside>
+</div>
+</section>
+
+  <!-- SHOP -->
+<section id="shop" class="container section">
+<h2>Shop — Skincare & Makeup</h2>
+<div id="shopGrid" class="shop-grid"></div>
+
+<div class="cart card">
+<h4>Your Cart</h4>
+<div id="cartItems">Cart is empty.</div>
+<div class="cart-total">
+<div>Total: <span id="cartTotal">$0</span></div>
+<button id="checkout" class="btn gold">Checkout</button>
+</div>
+</div>
+</section>
+
+  <!-- Contact -->
+<section id="contact" class="container section card">
+<h2>Contact the Doctor</h2>
+<p class="muted">Send a quick message — doctor replies within 48 hours (sample)</p>
+<form id="contactForm">
+<div class="grid-2">
+<input required id="cname" placeholder="Full name" />
+<input required id="cemail" type="email" placeholder="Email" />
+</div>
+<textarea required id="cmsg" placeholder="Describe your concern"></textarea>
+<div class="form-actions">
+<button class="btn gold" type="submit">Send to Doctor</button>
+</div>
+</form>
+</section>
+
+  <!-- COMMUNITY CHAT -->
+<section id="chat" class="container section">
+<div class="grid-2">
+<div class="card">
+<h3>Girls' Chat Group</h3>
+<p class="muted">Share reviews, tips, and product experiences.</p>
+
+<div class="chat-form">
+<input id="chatName" placeholder="Your display name" />
+<div class="chat-input">
+<input id="chatMsg" placeholder="Say something..." />
+<button id="sendChat" class="btn gold">Send</button>
+</div>
+</div>
+
+<div id="chatBox" class="chat-box"></div>
+</div>
+
+<aside class="card">
+<h4>Community Challenges</h4>
+<ul>
+<li>30-day Hydration Challenge — win a sample box</li>
+<li>No-makeup Wednesdays — share your progress</li>
+</ul>
+
+<h4 style="margin-top:1rem">Suggest a Product</h4>
+<input id="suggestName" placeholder="Product name" />
+<input id="suggestLink" placeholder="Link (optional)" />
+<button id="suggestBtn" class="btn outline">Suggest</button>
+</aside>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="container footer-grid">
+<div>
+<div class="brand-title">Clinic Beauty</div>
+<div class="muted">Contact: +20 100 000 0000 • hello@clinicbeauty.example</div>
+<div class="muted">Address: Cairo, Egypt (example)</div>
+</div>
+<div class="footer-links">
+<a href="#shop">Shop</a> • 
+<a href="#test">Skin Test</a> • 
+<a href="#chat">Community</a>
+</div>
+</div>
+</footer>
+
+  <script src="2.js"></script>
+</body>
+</html>
